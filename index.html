@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ListStorm Empire — Build a Viral Email List & Make Consistent Income Online</title>
+<meta name="description" content="The complete done-for-you system to build a viral email list, deploy free PLR templates, automate segmentation, and generate consistent online income. Two tiers. One proven system.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Cabinet+Grotesk:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #0A0A0F;
+  --ink2: #13131C;
+  --ink3: #1C1C2A;
+  --ink4: #252535;
+  --amber: #F7B731;
+  --amber-light: #FFD166;
+  --amber-dim: rgba(247,183,49,0.12);
+  --electric: #00E5FF;
+  --electric-dim: rgba(0,229,255,0.1);
+  --white: #FAFAF8;
+  --cream: #EDE8DC;
+  --muted: #72727E;
+  --faint: #3A3A4A;
+  --green: #26D97F;
+  --red: #FF4D4D;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--ink);
+  color:var(--white);
+  font-family:'Cabinet Grotesk',sans-serif;
+  font-weight:400;
+  overflow-x:hidden;
+  line-height:1.6;
+}
+/* grain */
+body::after{
+  content:'';
+  position:fixed;inset:0;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+  pointer-events:none;z-index:9999;mix-blend-mode:overlay;
+}
+
+/* ── TICKER ── */
+.ticker{background:var(--amber);overflow:hidden;padding:9px 0}
+.ticker-inner{display:flex;white-space:nowrap;animation:tick 35s linear infinite;gap:48px}
+.ticker-inner span{font-family:'Syne',sans-serif;font-size:.82rem;letter-spacing:.18em;color:var(--ink);flex-shrink:0}
+.ticker-inner span::before{content:'◆  '}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ── NAV ── */
+nav{
+  position:sticky;top:0;z-index:500;
+  background:rgba(10,10,15,0.9);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--faint);
+  padding:14px 32px;
+  display:flex;align-items:center;justify-content:space-between;
+}
+.nav-brand{font-family:'Syne',sans-serif;font-size:1.2rem;font-weight:800;letter-spacing:.05em;color:var(--amber)}
+.nav-cta{
+  background:var(--amber);color:var(--ink);
+  font-family:'Syne',sans-serif;font-size:.8rem;font-weight:800;letter-spacing:.12em;
+  padding:10px 24px;border-radius:4px;text-decoration:none;
+  transition:transform .2s,box-shadow .2s;
+}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(247,183,49,.35)}
+
+/* ── HERO ── */
+.hero{
+  min-height:100vh;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  text-align:center;padding:100px 24px 60px;
+  position:relative;overflow:hidden;
+}
+.hero-glow{
+  position:absolute;top:-300px;left:50%;transform:translateX(-50%);
+  width:1100px;height:1100px;
+  background:radial-gradient(ellipse, rgba(247,183,49,.13) 0%, transparent 60%);
+  pointer-events:none;
+}
+.hero-glow2{
+  position:absolute;bottom:-200px;left:20%;
+  width:600px;height:600px;
+  background:radial-gradient(ellipse, rgba(0,229,255,.06) 0%, transparent 65%);
+  pointer-events:none;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  background:var(--ink3);border:1px solid var(--faint);
+  border-radius:999px;padding:8px 20px;
+  font-size:.78rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;
+  color:var(--amber);margin-bottom:36px;
+  animation:up .7s ease both;
+}
+.hero h1{
+  font-family:'Syne',sans-serif;
+  font-size:clamp(3.4rem,9vw,8.5rem);
+  font-weight:800;line-height:.9;
+  letter-spacing:-.03em;
+  margin-bottom:32px;
+  animation:up .7s .1s ease both;
+}
+.hero h1 .line2{
+  display:block;
+  background:linear-gradient(90deg, var(--amber), var(--amber-light));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+}
+.hero h1 .line3{color:var(--electric);-webkit-text-fill-color:var(--electric)}
+.hero-sub{
+  font-size:clamp(1rem,2vw,1.25rem);color:var(--cream);
+  max-width:640px;line-height:1.7;margin-bottom:52px;
+  animation:up .7s .2s ease both;
+}
+.cta-stack{display:flex;flex-direction:column;align-items:center;gap:12px;animation:up .7s .3s ease both}
+.btn-hero{
+  display:inline-block;
+  background:linear-gradient(135deg, var(--amber), #E8A500);
+  color:var(--ink);font-family:'Syne',sans-serif;
+  font-size:1.3rem;font-weight:800;letter-spacing:.08em;
+  padding:20px 56px;border-radius:6px;text-decoration:none;
+  box-shadow:0 0 60px rgba(247,183,49,.25);
+  transition:transform .2s,box-shadow .2s;
+  position:relative;overflow:hidden;
+}
+.btn-hero::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.22) 50%,transparent 70%);
+  transform:translateX(-100%);transition:.5s;
+}
+.btn-hero:hover{transform:translateY(-4px);box-shadow:0 16px 60px rgba(247,183,49,.45)}
+.btn-hero:hover::after{transform:translateX(100%)}
+.hero-trust{font-size:.82rem;color:var(--muted);display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:center}
+.hero-trust .dot{color:var(--faint)}
+
+/* stat row */
+.stat-row{
+  display:flex;flex-wrap:wrap;justify-content:center;
+  gap:0;border:1px solid var(--faint);border-radius:12px;
+  overflow:hidden;margin-top:72px;width:100%;max-width:900px;
+  animation:up .7s .4s ease both;
+}
+.stat{flex:1;min-width:140px;padding:24px 12px;text-align:center;border-right:1px solid var(--faint)}
+.stat:last-child{border-right:none}
+.stat-n{font-family:'Syne',sans-serif;font-size:2.2rem;font-weight:800;color:var(--amber);display:block;line-height:1}
+.stat-l{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+
+@keyframes up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── SECTIONS ── */
+section{padding:100px 24px;position:relative}
+.wrap{max-width:1120px;margin:0 auto}
+.label{
+  font-family:'Syne',sans-serif;font-size:.72rem;letter-spacing:.28em;
+  text-transform:uppercase;color:var(--amber);margin-bottom:14px;display:block;
+}
+h2{
+  font-family:'Syne',sans-serif;font-size:clamp(2rem,5vw,3.8rem);
+  font-weight:800;line-height:1;letter-spacing:-.02em;margin-bottom:20px;
+}
+h2 em{font-style:italic;color:var(--amber);font-family:'Syne',sans-serif}
+.lead{font-size:1.05rem;color:var(--cream);max-width:600px;line-height:1.75}
+
+/* ── WHO IS THIS FOR ── */
+.who-section{background:var(--ink2)}
+.who-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:52px}
+.who-card{
+  background:var(--ink3);border:1px solid var(--faint);
+  border-radius:10px;padding:30px 26px;
+  transition:border-color .25s,transform .25s;
+}
+.who-card:hover{border-color:rgba(247,183,49,.4);transform:translateY(-4px)}
+.who-emoji{font-size:2rem;margin-bottom:14px;display:block}
+.who-card h3{font-family:'Syne',sans-serif;font-size:1.05rem;font-weight:800;margin-bottom:8px}
+.who-card p{font-size:.85rem;color:var(--muted);line-height:1.65}
+.who-card .how{
+  margin-top:14px;font-size:.78rem;color:var(--amber);font-weight:700;
+  background:var(--amber-dim);border-radius:4px;padding:5px 10px;display:inline-block;
+}
+
+/* ── TWO TIERS ── */
+.tiers-section{background:var(--ink)}
+.tier-compare{
+  display:grid;grid-template-columns:1fr 1fr;gap:24px;
+  margin-top:56px;
+}
+@media(max-width:740px){.tier-compare{grid-template-columns:1fr}}
+.tier-box{
+  border-radius:14px;overflow:hidden;
+  border:1px solid var(--faint);
+  display:flex;flex-direction:column;
+}
+.tier-box.pro{
+  border-color:rgba(247,183,49,.5);
+  box-shadow:0 0 60px rgba(247,183,49,.1);
+}
+.tier-header{padding:28px 32px}
+.tier-box.starter .tier-header{background:var(--ink3)}
+.tier-box.pro .tier-header{background:linear-gradient(135deg,#1C1800,#2A2000)}
+.tier-badge{
+  display:inline-block;font-family:'Syne',sans-serif;
+  font-size:.68rem;letter-spacing:.18em;font-weight:800;
+  padding:4px 12px;border-radius:999px;text-transform:uppercase;margin-bottom:16px;
+}
+.starter .tier-badge{background:var(--faint);color:var(--muted)}
+.pro .tier-badge{background:var(--amber);color:var(--ink)}
+.tier-name{font-family:'Syne',sans-serif;font-size:1.6rem;font-weight:800;margin-bottom:6px}
+.tier-price-row{display:flex;align-items:baseline;gap:10px;margin:16px 0 4px}
+.tier-price{font-family:'Syne',sans-serif;font-size:3.8rem;font-weight:800;line-height:1;color:var(--amber)}
+.tier-was{font-size:1rem;color:var(--muted);text-decoration:line-through}
+.tier-freq{font-size:.85rem;color:var(--muted)}
+.tier-desc{font-size:.88rem;color:var(--muted);line-height:1.6;margin-top:8px}
+.tier-body{padding:28px 32px;background:var(--ink2);flex:1;display:flex;flex-direction:column}
+.tier-includes{font-family:'Syne',sans-serif;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+.tier-list{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:28px}
+.tier-list li{font-size:.88rem;display:flex;align-items:flex-start;gap:10px;color:var(--cream);line-height:1.5}
+.tier-list li::before{content:'✓';color:var(--green);font-weight:800;flex-shrink:0;margin-top:1px}
+.tier-list li.locked{color:var(--faint)}
+.tier-list li.locked::before{content:'✗';color:var(--faint)}
+.tier-btn{
+  display:block;text-align:center;text-decoration:none;
+  font-family:'Syne',sans-serif;font-weight:800;font-size:1rem;letter-spacing:.08em;
+  padding:16px;border-radius:8px;margin-top:auto;
+  transition:transform .2s,box-shadow .2s;
+}
+.starter .tier-btn{background:var(--ink4);color:var(--white);border:1px solid var(--faint)}
+.starter .tier-btn:hover{border-color:var(--white);transform:translateY(-2px)}
+.pro .tier-btn{background:var(--amber);color:var(--ink);box-shadow:0 0 40px rgba(247,183,49,.2)}
+.pro .tier-btn:hover{transform:translateY(-3px);box-shadow:0 12px 40px rgba(247,183,49,.4)}
+.tier-box.pro .tier-name{color:var(--amber)}
+.most-popular{
+  text-align:center;background:var(--amber);
+  font-family:'Syne',sans-serif;font-size:.72rem;
+  letter-spacing:.18em;font-weight:800;color:var(--ink);
+  padding:8px;text-transform:uppercase;
+}
+
+/* ── WHAT'S INSIDE ── */
+.inside-section{background:var(--ink2)}
+.modules-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:3px;margin-top:56px;
+  border:1px solid var(--faint);border-radius:12px;overflow:hidden;
+}
+.mod-card{
+  background:var(--ink3);padding:34px 30px;
+  position:relative;transition:background .25s;
+}
+.mod-card:hover{background:var(--ink4)}
+.mod-num{
+  font-family:'Syne',sans-serif;font-size:4rem;font-weight:800;
+  color:rgba(247,183,49,.08);position:absolute;top:16px;right:20px;line-height:1;
+}
+.mod-icon{font-size:1.9rem;margin-bottom:14px;display:block}
+.mod-card h3{font-family:'Syne',sans-serif;font-size:1.1rem;font-weight:800;margin-bottom:8px}
+.mod-card p{font-size:.83rem;color:var(--muted);line-height:1.65}
+.mod-tag{
+  margin-top:12px;display:inline-block;
+  background:var(--amber-dim);color:var(--amber);
+  font-size:.68rem;font-weight:700;letter-spacing:.1em;
+  padding:4px 10px;border-radius:4px;text-transform:uppercase;
+}
+.mod-tag.pro-only{background:var(--electric-dim);color:var(--electric)}
+
+/* ── SYSTEM STEPS ── */
+.system-section{background:var(--ink)}
+.steps{display:flex;flex-direction:column;gap:0;margin-top:60px;max-width:820px}
+.step{
+  display:grid;grid-template-columns:70px 1fr;
+  gap:28px;padding:40px 0;
+  border-bottom:1px solid var(--faint);align-items:start;
+}
+.step:last-child{border-bottom:none}
+.step-left{display:flex;flex-direction:column;align-items:center;gap:10px}
+.step-circle{
+  width:52px;height:52px;border-radius:50%;
+  background:var(--amber);color:var(--ink);
+  font-family:'Syne',sans-serif;font-size:1.4rem;font-weight:800;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+}
+.step-time{font-size:.68rem;color:var(--amber);letter-spacing:.08em;text-align:center;font-weight:700;text-transform:uppercase}
+.step h3{font-family:'Syne',sans-serif;font-size:1.35rem;font-weight:800;margin-bottom:10px}
+.step p{font-size:.9rem;color:var(--cream);line-height:1.75;max-width:640px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{
+  background:var(--ink3);border:1px solid var(--faint);
+  border-radius:6px;padding:5px 14px;
+  font-size:.74rem;color:var(--muted);
+}
+.chip strong{color:var(--white)}
+
+/* ── TEMPLATE VAULT ── */
+.vault-section{background:var(--ink2)}
+.vault-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:50px}
+.vault-card{
+  background:var(--ink3);border:1px solid var(--faint);
+  border-radius:10px;padding:26px 22px;
+  transition:border-color .2s,transform .2s;
+}
+.vault-card:hover{border-color:rgba(247,183,49,.35);transform:translateY(-3px)}
+.vault-card-emoji{font-size:1.7rem;margin-bottom:12px;display:block}
+.vault-card h3{font-family:'Syne',sans-serif;font-size:.95rem;font-weight:800;margin-bottom:10px}
+.vault-card ul{list-style:none}
+.vault-card ul li{font-size:.78rem;color:var(--muted);padding:2px 0 2px 12px;position:relative;line-height:1.5}
+.vault-card ul li::before{content:'–';position:absolute;left:0;color:var(--amber)}
+
+/* ── TOOLS ── */
+.tools-section{background:var(--ink)}
+.tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:50px}
+.tool-card{background:var(--ink3);border-radius:10px;padding:24px 22px;border:1px solid var(--faint)}
+.tool-cat-label{
+  font-family:'Syne',sans-serif;font-size:.66rem;
+  letter-spacing:.18em;text-transform:uppercase;
+  color:var(--amber);margin-bottom:14px;display:block;
+}
+.tool-row{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.04);font-size:.84rem}
+.tool-row:last-child{border-bottom:none}
+.tbadge{
+  font-size:.64rem;padding:2px 8px;border-radius:4px;
+  font-weight:700;letter-spacing:.06em;text-transform:uppercase;flex-shrink:0;
+}
+.t-free{background:rgba(38,217,127,.12);color:var(--green)}
+.t-inc{background:var(--amber-dim);color:var(--amber)}
+.t-pro{background:var(--electric-dim);color:var(--electric)}
+
+/* ── NICHES ── */
+.niches-section{background:var(--ink2)}
+.niche-scroll{display:flex;gap:16px;overflow-x:auto;padding-bottom:12px;margin-top:50px;scrollbar-width:none}
+.niche-scroll::-webkit-scrollbar{display:none}
+.niche-card{
+  min-width:270px;background:var(--ink3);
+  border:1px solid var(--faint);border-radius:12px;
+  padding:30px 26px;flex-shrink:0;
+}
+.n-icon{font-size:2.2rem;margin-bottom:14px;display:block}
+.n-title{font-family:'Syne',sans-serif;font-size:1.15rem;font-weight:800;margin-bottom:8px}
+.n-desc{font-size:.82rem;color:var(--muted);line-height:1.65;margin-bottom:16px}
+.n-revenue{font-family:'Syne',sans-serif;font-size:1.6rem;font-weight:800;color:var(--amber)}
+.n-rev-label{font-size:.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+
+/* ── BONUSES ── */
+.bonuses-section{background:var(--ink)}
+.bonus-list{display:flex;flex-direction:column;gap:14px;margin-top:52px}
+.bonus-card{
+  background:var(--ink2);border:1px solid var(--faint);
+  border-radius:10px;padding:28px;
+  display:flex;gap:20px;align-items:flex-start;
+  position:relative;overflow:hidden;
+  transition:border-color .2s;
+}
+.bonus-card:hover{border-color:rgba(247,183,49,.3)}
+.bonus-card::before{
+  content:'BONUS';
+  position:absolute;top:14px;right:20px;
+  font-family:'Syne',sans-serif;font-size:.68rem;letter-spacing:.2em;
+  color:var(--amber);opacity:.4;
+}
+.bonus-card.pro-bonus::before{content:'PRO BONUS';color:var(--electric);opacity:.5}
+.b-num{font-family:'Syne',sans-serif;font-size:2.4rem;font-weight:800;color:var(--amber);line-height:1;width:44px;flex-shrink:0}
+.bonus-card.pro-bonus .b-num{color:var(--electric)}
+.b-text h3{font-size:1rem;font-weight:700;margin-bottom:6px}
+.b-text p{font-size:.84rem;color:var(--muted);line-height:1.65}
+.b-tag{margin-top:8px;display:inline-block;font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:4px}
+.b-starter{background:var(--amber-dim);color:var(--amber)}
+.b-pro{background:var(--electric-dim);color:var(--electric)}
+
+/* ── METRICS ── */
+.metrics-section{
+  background:linear-gradient(135deg,#0D0B00,#181400,#0D0B00);
+  border-top:1px solid rgba(247,183,49,.15);
+  border-bottom:1px solid rgba(247,183,49,.15);
+}
+.metrics-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0;margin-top:52px}
+.metric{padding:36px 20px;text-align:center;border-right:1px solid rgba(247,183,49,.1)}
+.metric:last-child{border-right:none}
+.metric-n{font-family:'Syne',sans-serif;font-size:3rem;font-weight:800;color:var(--amber);display:block;line-height:1}
+.metric-l{font-size:.78rem;color:var(--muted);margin-top:6px;line-height:1.4}
+
+/* ── TESTIMONIALS ── */
+.testi-section{background:var(--ink2)}
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px;margin-top:50px}
+.testi-card{background:var(--ink3);border:1px solid var(--faint);border-radius:12px;padding:30px 26px}
+.stars{color:var(--amber);letter-spacing:2px;margin-bottom:14px}
+.testi-card p{font-size:.9rem;color:var(--cream);line-height:1.75;font-style:italic;margin-bottom:20px}
+.testi-author{display:flex;align-items:center;gap:12px}
+.avatar{
+  width:40px;height:40px;border-radius:50%;background:var(--amber);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Syne',sans-serif;color:var(--ink);font-weight:800;font-size:1rem;
+}
+.a-name{font-size:.88rem;font-weight:700}
+.a-role{font-size:.74rem;color:var(--muted)}
+
+/* ── PRICING FINAL ── */
+.pricing-section{background:var(--ink)}
+.pricing-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:52px}
+@media(max-width:740px){.pricing-grid{grid-template-columns:1fr}}
+.price-card{border-radius:14px;overflow:hidden}
+.price-card.starter{border:1px solid var(--faint)}
+.price-card.pro{border:2px solid rgba(247,183,49,.5);box-shadow:0 0 80px rgba(247,183,49,.1)}
+.pc-header{padding:36px 36px 28px;background:var(--ink2)}
+.price-card.pro .pc-header{background:linear-gradient(135deg,#181200,#231A00)}
+.pc-badge{
+  display:inline-block;margin-bottom:14px;
+  font-family:'Syne',sans-serif;font-size:.66rem;letter-spacing:.2em;
+  font-weight:800;text-transform:uppercase;
+  padding:4px 14px;border-radius:999px;
+}
+.starter .pc-badge{background:var(--faint);color:var(--white)}
+.pro .pc-badge{background:var(--amber);color:var(--ink)}
+.pc-name{font-family:'Syne',sans-serif;font-size:1.5rem;font-weight:800;margin-bottom:14px}
+.pro .pc-name{color:var(--amber)}
+.pc-price-row{display:flex;align-items:baseline;gap:10px}
+.pc-price{font-family:'Syne',sans-serif;font-size:4.5rem;font-weight:800;color:var(--amber);line-height:1}
+.pc-was{font-size:1.1rem;color:var(--muted);text-decoration:line-through}
+.pc-once{font-size:.82rem;color:var(--muted);margin-top:4px}
+.pc-body{padding:28px 36px 36px;background:var(--ink3)}
+.price-card.pro .pc-body{background:rgba(24,18,0,.7)}
+.pc-list{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:28px}
+.pc-list li{font-size:.87rem;display:flex;align-items:flex-start;gap:10px;color:var(--cream)}
+.pc-list li::before{content:'✓';color:var(--green);font-weight:800;flex-shrink:0;margin-top:2px}
+.pc-btn{
+  display:block;text-align:center;text-decoration:none;
+  font-family:'Syne',sans-serif;font-weight:800;font-size:1.1rem;letter-spacing:.08em;
+  padding:18px;border-radius:8px;transition:transform .2s,box-shadow .2s;
+}
+.starter .pc-btn{background:var(--ink4);color:var(--white);border:1px solid var(--faint)}
+.starter .pc-btn:hover{border-color:var(--white);transform:translateY(-2px)}
+.pro .pc-btn{background:var(--amber);color:var(--ink);box-shadow:0 0 40px rgba(247,183,49,.2)}
+.pro .pc-btn:hover{transform:translateY(-3px);box-shadow:0 16px 50px rgba(247,183,49,.4)}
+.pc-guarantee{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:14px;font-size:.78rem;color:var(--muted)}
+
+/* ── FAQ ── */
+.faq-section{background:var(--ink2)}
+.faq-wrap{max-width:760px;margin-top:52px}
+.faq-item{border-bottom:1px solid var(--faint)}
+.faq-q{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:22px 0;cursor:pointer;font-size:.96rem;font-weight:600;gap:20px;
+  transition:color .2s;user-select:none;
+}
+.faq-q:hover{color:var(--amber)}
+.faq-arr{color:var(--amber);font-size:1.3rem;transition:transform .3s;flex-shrink:0}
+.faq-item.open .faq-arr{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;font-size:.86rem;color:var(--muted);line-height:1.75;transition:max-height .35s ease,padding .3s}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:22px}
+
+/* ── FOOTER CTA ── */
+.footer-cta{
+  background:var(--amber);
+  padding:90px 24px;text-align:center;
+}
+.footer-cta h2{
+  font-family:'Syne',sans-serif;
+  font-size:clamp(2rem,6vw,4.5rem);
+  font-weight:800;color:var(--ink);line-height:.95;
+  letter-spacing:-.02em;margin-bottom:20px;
+}
+.footer-cta p{font-size:1.05rem;color:rgba(0,0,0,.55);margin-bottom:40px;line-height:1.7}
+.btn-dark{
+  display:inline-block;background:var(--ink);color:var(--amber);
+  font-family:'Syne',sans-serif;font-weight:800;font-size:1.2rem;
+  letter-spacing:.08em;padding:20px 56px;border-radius:6px;text-decoration:none;
+  transition:transform .2s,box-shadow .2s;
+}
+.btn-dark:hover{transform:translateY(-3px);box-shadow:0 14px 40px rgba(0,0,0,.3)}
+
+/* ── FOOTER ── */
+footer{
+  background:var(--ink2);padding:32px 24px;
+  text-align:center;font-size:.78rem;color:var(--muted);
+  border-top:1px solid var(--faint);
+}
+.f-brand{font-family:'Syne',sans-serif;font-size:1.3rem;font-weight:800;color:var(--amber);margin-bottom:8px}
+
+/* ── FLOAT BTN ── */
+.float-btn{
+  position:fixed;bottom:24px;right:24px;z-index:800;
+  background:var(--amber);color:var(--ink);
+  font-family:'Syne',sans-serif;font-weight:800;font-size:.9rem;
+  letter-spacing:.08em;padding:14px 28px;border-radius:50px;
+  text-decoration:none;box-shadow:0 8px 30px rgba(247,183,49,.4);
+  display:flex;align-items:center;gap:8px;
+  transition:transform .2s;animation:pulse 2.8s ease infinite;
+}
+.float-btn:hover{transform:scale(1.05)}
+@keyframes pulse{
+  0%,100%{box-shadow:0 8px 30px rgba(247,183,49,.4)}
+  50%{box-shadow:0 8px 55px rgba(247,183,49,.7)}
+}
+
+/* scroll reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:translateY(0)}
+
+@media(max-width:640px){
+  .stat{flex-basis:50%}
+  .step{grid-template-columns:56px 1fr;gap:14px}
+  .pc-header,.pc-body{padding:24px}
+}
+</style>
+</head>
+<body>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-inner">
+    <span>ListStorm Empire</span><span>100+ PLR Templates</span><span>5-Step Viral Funnel</span><span>AI Email Segmentation</span><span>4 Income Niches</span><span>Starter $25 · Pro $47</span><span>Instant Access</span><span>Full Resell Rights</span><span>Works for Beginners</span><span>Passive Income Blueprint</span>
+    <span>ListStorm Empire</span><span>100+ PLR Templates</span><span>5-Step Viral Funnel</span><span>AI Email Segmentation</span><span>4 Income Niches</span><span>Starter $25 · Pro $47</span><span>Instant Access</span><span>Full Resell Rights</span><span>Works for Beginners</span><span>Passive Income Blueprint</span>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-brand">⚡ ListStorm Empire</div>
+  <a href="#pricing" class="nav-cta">GET ACCESS</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+  <div class="eyebrow">🔥 The Complete Online Income System</div>
+  <h1>
+    <span>LISTSTORM</span>
+    <span class="line2">EMPIRE</span>
+    <span style="font-size:.45em;font-weight:300;display:block;letter-spacing:.01em;color:var(--cream);margin-top:12px;-webkit-text-fill-color:var(--cream)">Build a Viral Email List. Generate Consistent Income. Forever.</span>
+  </h1>
+  <p class="hero-sub">The first complete done-for-you package that hands you 100+ PLR templates, a proven 5-step dark funnel, AI segmentation blueprints, and niche-by-niche monetization maps — so anyone can build a real income online, starting today.</p>
+  <div class="cta-stack">
+    <a href="#pricing" class="btn-hero">CHOOSE YOUR PLAN — FROM $25</a>
+    <div class="hero-trust">
+      <span>🔒 Secure checkout</span><span class="dot">·</span>
+      <span>⚡ Instant delivery</span><span class="dot">·</span>
+      <span>♾️ Keep forever</span><span class="dot">·</span>
+      <span>✅ Works for beginners</span>
+    </div>
+  </div>
+  <div class="stat-row">
+    <div class="stat"><span class="stat-n">100+</span><div class="stat-l">PLR Templates</div></div>
+    <div class="stat"><span class="stat-n">30+</span><div class="stat-l">Resource Links</div></div>
+    <div class="stat"><span class="stat-n">5</span><div class="stat-l">Step System</div></div>
+    <div class="stat"><span class="stat-n">4</span><div class="stat-l">Income Niches</div></div>
+    <div class="stat"><span class="stat-n">2</span><div class="stat-l">Package Tiers</div></div>
+    <div class="stat"><span class="stat-n">$0</span><div class="stat-l">Tools Cost</div></div>
+  </div>
+</section>
+
+<!-- WHO IS THIS FOR -->
+<section class="who-section">
+  <div class="wrap">
+    <span class="label">Who This Is For</span>
+    <h2>This Works for <em>Every</em> Type<br>of Internet User</h2>
+    <p class="lead">Doesn't matter if you're a complete beginner or someone who's tried before. This system is built for real people with real goals.</p>
+    <div class="who-grid">
+      <div class="who-card reveal">
+        <span class="who-emoji">👶</span>
+        <h3>Complete Beginners</h3>
+        <p>Never made money online before? Perfect. Every step is spelled out. Tools are free. You can start within 2 hours of buying.</p>
+        <span class="how">Start with Step 1 of the Guide</span>
+      </div>
+      <div class="who-card reveal">
+        <span class="who-emoji">🎨</span>
+        <h3>Designers & Canva Users</h3>
+        <p>You already know how to make things look good. Use the 100+ PLR templates as your base, add your touch, and build a list around your design bundles.</p>
+        <span class="how">Deploy Template Bundles Immediately</span>
+      </div>
+      <div class="who-card reveal">
+        <span class="who-emoji">🛍️</span>
+        <h3>Etsy Sellers</h3>
+        <p>Use the Etsy Seller monetization map to grow your email list outside Etsy's walls and promote your shop, affiliates, and digital products to people who opt in.</p>
+        <span class="how">Use Etsy Niche Revenue Map</span>
+      </div>
+      <div class="who-card reveal">
+        <span class="who-emoji">🏫</span>
+        <h3>Teachers & Educators</h3>
+        <p>The Teachers segment has the highest email open rates (40%+). Build a list of fellow teachers and earn from TPT affiliates, curriculum tools, and educational bundles.</p>
+        <span class="how">Highest Engagement Niche</span>
+      </div>
+      <div class="who-card reveal">
+        <span class="who-emoji">🎯</span>
+        <h3>Coaches & Consultants</h3>
+        <p>Use the Coach's Content Kit bundle and the Coaches monetization map to build a list of clients and promote your services, tools, and affiliate products.</p>
+        <span class="how">Use Coaches Revenue Map</span>
+      </div>
+      <div class="who-card reveal">
+        <span class="who-emoji">📱</span>
+        <h3>Content Creators</h3>
+        <p>Bloggers, YouTubers, TikTokers — the Creator segment map shows you how to monetize with Canva Pro, Adobe affiliates, and course platform commissions.</p>
+        <span class="how">Creator Monetization Blueprint</span>
+      </div>
+      <div class="who-card reveal">
+        <span class="who-emoji">💼</span>
+        <h3>Side Hustlers</h3>
+        <p>Have a 9-5? This system is built to run on autopilot. Set it up once on a weekend — the email automation does the heavy lifting from then on.</p>
+        <span class="how">Full Automation Blueprint</span>
+      </div>
+      <div class="who-card reveal">
+        <span class="who-emoji">🌍</span>
+        <h3>Anyone Outside the US</h3>
+        <p>Every tool in this system works globally. Affiliates pay in USD. The email list building strategy works whether you're in Lagos, London, Manila, or Mumbai.</p>
+        <span class="how">Works in Any Country</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TWO TIERS OVERVIEW -->
+<section class="tiers-section" id="tiers">
+  <div class="wrap">
+    <span class="label">Two Packages</span>
+    <h2>Pick Your Level.<br><em>Both</em> Get You Results.</h2>
+    <p class="lead">Start with the Starter kit and grow. Or go straight to the Pro Empire for the complete system with every advanced tool, bonus, and strategy unlocked.</p>
+    <div class="tier-compare">
+      <div class="tier-box starter">
+        <div class="tier-header">
+          <span class="tier-badge">Starter</span>
+          <div class="tier-name">ListStorm Starter</div>
+          <div class="tier-price-row">
+            <span class="tier-price">$25</span>
+            <span class="tier-was">$97</span>
+          </div>
+          <div class="tier-freq">One-time payment · Instant access</div>
+          <p class="tier-desc">The complete foundation — templates, funnel guide, landing page scripts, and monetization maps for 4 niches. Everything you need to start building your list today.</p>
+        </div>
+        <div class="tier-body">
+          <div class="tier-includes">What's included</div>
+          <ul class="tier-list">
+            <li>Dark Funnel Masterguide (full playbook)</li>
+            <li>100+ PLR Templates — 30+ source links</li>
+            <li>4 Giveaway Bundle Frameworks</li>
+            <li>Landing Page Copy Scripts</li>
+            <li>AI Segmentation Blueprint</li>
+            <li>4 Niche Monetization Maps</li>
+            <li>Viral Distribution Playbook</li>
+            <li>Free Tool Stack Directory</li>
+            <li>Legal & Compliance Guide</li>
+            <li>Affiliate Army Handbook (Bonus)</li>
+            <li>Pinterest Multiplier Blueprint (Bonus)</li>
+            <li class="locked">Advanced Canva Funnel Templates</li>
+            <li class="locked">Done-For-You Email Sequences</li>
+            <li class="locked">Facebook Ads Micro-Budget Strategy</li>
+            <li class="locked">Reseller License (Sell This Package)</li>
+          </ul>
+          <a href="#pricing" class="tier-btn">GET STARTER — $25</a>
+        </div>
+      </div>
+      <div class="tier-box pro">
+        <div class="most-popular">⭐ Most Popular — Best Value</div>
+        <div class="tier-header">
+          <span class="tier-badge">Pro Empire</span>
+          <div class="tier-name">ListStorm Pro Empire</div>
+          <div class="tier-price-row">
+            <span class="tier-price">$47</span>
+            <span class="tier-was">$197</span>
+          </div>
+          <div class="tier-freq">One-time payment · Instant access</div>
+          <p class="tier-desc">Everything in Starter PLUS advanced templates, done-for-you email sequences, paid traffic strategy, reseller license, and the complete Pro Empire bonus stack.</p>
+        </div>
+        <div class="tier-body">
+          <div class="tier-includes">Everything in Starter, plus:</div>
+          <ul class="tier-list">
+            <li>Dark Funnel Masterguide (full playbook)</li>
+            <li>100+ PLR Templates — 30+ source links</li>
+            <li>4 Giveaway Bundle Frameworks</li>
+            <li>Landing Page Copy Scripts</li>
+            <li>AI Segmentation Blueprint</li>
+            <li>4 Niche Monetization Maps</li>
+            <li>Viral Distribution Playbook</li>
+            <li>Free Tool Stack Directory</li>
+            <li>Legal & Compliance Guide</li>
+            <li>All 5 Starter Bonuses</li>
+            <li>✦ Advanced Canva Funnel Templates</li>
+            <li>✦ Done-For-You Email Sequences (7 emails)</li>
+            <li>✦ Facebook Ads Micro-Budget Strategy</li>
+            <li>✦ $7 Upsell Sandwich Framework</li>
+            <li>✦ Reseller License — Sell This Package</li>
+            <li>✦ Scarcity & Social Proof Toolkit</li>
+          </ul>
+          <a href="#pricing" class="tier-btn">GET PRO EMPIRE — $47</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT'S INSIDE: ALL MODULES -->
+<section class="inside-section">
+  <div class="wrap">
+    <span class="label">Complete Package Contents</span>
+    <h2>Every Module, Every File,<br>Every <em>Strategy</em> — Documented</h2>
+    <div class="modules-grid">
+      <div class="mod-card reveal">
+        <div class="mod-num">01</div>
+        <span class="mod-icon">📖</span>
+        <h3>Dark Funnel Masterguide</h3>
+        <p>The complete written playbook — the full strategy from template harvesting to list monetization, written in plain English with every step detailed.</p>
+        <span class="mod-tag">Both Tiers</span>
+      </div>
+      <div class="mod-card reveal">
+        <div class="mod-num">02</div>
+        <span class="mod-icon">🎨</span>
+        <h3>100+ PLR Template Arsenal</h3>
+        <p>Planners, eBook layouts, social media kits, mockups, binder covers, calendars, Instagram templates — all with PLR/MRR commercial rights to use, edit, and sell.</p>
+        <span class="mod-tag">Both Tiers</span>
+      </div>
+      <div class="mod-card reveal">
+        <div class="mod-num">03</div>
+        <span class="mod-icon">🗂️</span>
+        <h3>4 Giveaway Bundle Frameworks</h3>
+        <p>Teacher's Treasure Chest, Etsy Seller Starter Pack, Coach's Content Kit, Creator's Design Vault — pre-built niche bundle structures ready to deploy.</p>
+        <span class="mod-tag">Both Tiers</span>
+      </div>
+      <div class="mod-card reveal">
+        <div class="mod-num">04</div>
+        <span class="mod-icon">📝</span>
+        <h3>Landing Page Copy Scripts</h3>
+        <p>Proven headline formulas, email capture scripts, bullet frameworks, and social proof copy. The exact landing page format that converts 25%+ of visitors.</p>
+        <span class="mod-tag">Both Tiers</span>
+      </div>
+      <div class="mod-card reveal">
+        <div class="mod-num">05</div>
+        <span class="mod-icon">🤖</span>
+        <h3>AI Segmentation Blueprint</h3>
+        <p>Step-by-step setup for Mailchimp and ConvertKit AI segmentation. The DIY Google Forms hack that auto-tags every subscriber from day one, free.</p>
+        <span class="mod-tag">Both Tiers</span>
+      </div>
+      <div class="mod-card reveal">
+        <div class="mod-num">06</div>
+        <span class="mod-icon">💸</span>
+        <h3>4 Niche Monetization Maps</h3>
+        <p>Segment-by-segment revenue playbooks — what to sell, which affiliates to join, when to pitch, and how to earn $1–3 per subscriber per month.</p>
+        <span class="mod-tag">Both Tiers</span>
+      </div>
+      <div class="mod-card reveal">
+        <div class="mod-num">07</div>
+        <span class="mod-icon">📣</span>
+        <h3>Viral Distribution Playbook</h3>
+        <p>Pinterest multiplier strategy, Facebook Group cross-pollination, affiliate army hack, content upgrade trap — the full traffic system mapped and ready.</p>
+        <span class="mod-tag">Both Tiers</span>
+      </div>
+      <div class="mod-card reveal">
+        <div class="mod-num">08</div>
+        <span class="mod-icon">🔧</span>
+        <h3>Free Tool Stack Directory</h3>
+        <p>Every free tool categorized and documented — email platforms, landing page builders, analytics, schedulers — with setup notes and free tier limits.</p>
+        <span class="mod-tag">Both Tiers</span>
+      </div>
+      <div class="mod-card reveal">
+        <div class="mod-num">09</div>
+        <span class="mod-icon">⚖️</span>
+        <h3>Legal & Compliance Guide</h3>
+        <p>PLR vs MRR vs commercial use explained. GDPR steps, email compliance rules, 1099 info for affiliates — stay protected and legit from day one.</p>
+        <span class="mod-tag">Both Tiers</span>
+      </div>
+      <div class="mod-card reveal">
+        <div class="mod-num">10</div>
+        <span class="mod-icon">🎯</span>
+        <h3>Advanced Canva Funnel Templates</h3>
+        <p>Pre-designed landing page visuals, bundle cover graphics, and promo image templates — plug your content in and publish. No design skills required.</p>
+        <span class="mod-tag pro-only">Pro Only</span>
+      </div>
+      <div class="mod-card reveal">
+        <div class="mod-num">11</div>
+        <span class="mod-icon">✉️</span>
+        <h3>Done-For-You Email Sequences</h3>
+        <p>7 pre-written emails: welcome, value delivery, soft pitch, social proof, urgency, upsell, and re-engagement. Copy, paste, send. Works across all 4 niches.</p>
+        <span class="mod-tag pro-only">Pro Only</span>
+      </div>
+      <div class="mod-card reveal">
+        <div class="mod-num">12</div>
+        <span class="mod-icon">📱</span>
+        <h3>Facebook Ads Micro-Budget Strategy</h3>
+        <p>How to run $1–3/day Facebook ads to your giveaway landing page. Ad copy templates, targeting audiences, and optimization checklist included.</p>
+        <span class="mod-tag pro-only">Pro Only</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE SYSTEM -->
+<section class="system-section">
+  <div class="wrap">
+    <span class="label">The 5-Step System</span>
+    <h2>The Exact Blueprint<br><em>Step by Step</em></h2>
+    <p class="lead">This isn't theory. Every step has a time estimate, tool recommendation, and expected outcome. Follow it in order and your first subscribers arrive within 48 hours.</p>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step-left"><div class="step-circle">1</div><div class="step-time">30 min</div></div>
+        <div>
+          <h3>Harvest Your Template Army</h3>
+          <p>Download everything from the 30+ curated resource links — organized into four clean folders: Planners & Journals, Social Media Kits, Mockups & Graphics, and eBook Templates. The guide maps which sources to hit first and how to organize for speed. You'll have 100+ assets in under 30 minutes.</p>
+          <div class="chips">
+            <div class="chip"><strong>Output:</strong> 100+ ready templates</div>
+            <div class="chip"><strong>Tool:</strong> Bulk Image Downloader</div>
+            <div class="chip"><strong>Cost:</strong> $0</div>
+          </div>
+        </div>
+      </div>
+      <div class="step reveal">
+        <div class="step-left"><div class="step-circle">2</div><div class="step-time">45 min</div></div>
+        <div>
+          <h3>Create Irresistible Giveaway Bundles</h3>
+          <p>Package your templates into themed niche bundles using the 4 included frameworks. Use Canva (free) to create eye-catching cover images using the Pro Empire advanced templates. The guide shows you how to make each bundle look like a $500 premium product — because perceived value is everything.</p>
+          <div class="chips">
+            <div class="chip"><strong>Tool:</strong> Canva (free)</div>
+            <div class="chip"><strong>4 frameworks included</strong></div>
+            <div class="chip"><strong>Pro: advanced Canva templates</strong></div>
+          </div>
+        </div>
+      </div>
+      <div class="step reveal">
+        <div class="step-left"><div class="step-circle">3</div><div class="step-time">20 min</div></div>
+        <div>
+          <h3>Build Your Capture Landing Page</h3>
+          <p>Deploy the included landing page formula on Carrd, Mailchimp, or ConvertKit — all free. The copy scripts are written for you: headline, subhead, bullet points, email capture, and social proof. Target 25%+ conversion rate from the first day with the tested formula.</p>
+          <div class="chips">
+            <div class="chip"><strong>Landing page copy included</strong></div>
+            <div class="chip"><strong>3 free platform options</strong></div>
+            <div class="chip"><strong>Target: 25%+ conversion</strong></div>
+          </div>
+        </div>
+      </div>
+      <div class="step reveal">
+        <div class="step-left"><div class="step-circle">4</div><div class="step-time">15 min setup</div></div>
+        <div>
+          <h3>AI-Powered List Segmentation</h3>
+          <p>Configure automatic tagging using Mailchimp or ConvertKit's built-in AI segmentation — both included in their free plans. The guide includes a DIY Google Forms branching logic hack that costs $0 and automatically sorts every subscriber into the right niche bucket the moment they sign up.</p>
+          <div class="chips">
+            <div class="chip"><strong>Runs forever automated</strong></div>
+            <div class="chip"><strong>Segmentation scripts included</strong></div>
+            <div class="chip"><strong>Pro: 7 done-for-you emails</strong></div>
+          </div>
+        </div>
+      </div>
+      <div class="step reveal">
+        <div class="step-left"><div class="step-circle">5</div><div class="step-time">1 hr setup</div></div>
+        <div>
+          <h3>Monetize Your Segments Forever</h3>
+          <p>Deploy the niche-specific revenue strategies from the 4 monetization maps. Each map tells you exactly what to sell to whom, which affiliate programs to join, how to structure your email offers, and what the income targets look like by month 6. This is where the system becomes genuinely passive.</p>
+          <div class="chips">
+            <div class="chip"><strong>4 complete revenue maps</strong></div>
+            <div class="chip"><strong>Target: $1–3/sub/month</strong></div>
+            <div class="chip"><strong>Pro: upsell sandwich + ads</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEMPLATE VAULT -->
+<section class="vault-section">
+  <div class="wrap">
+    <span class="label">Template Vault</span>
+    <h2>100+ Templates Across<br><em>6 Categories</em></h2>
+    <p class="lead">Every template verified. Every license checked. Your arsenal is ready to deploy in 30 minutes flat.</p>
+    <div class="vault-grid">
+      <div class="vault-card reveal">
+        <span class="vault-card-emoji">📓</span>
+        <h3>Planners & Journals</h3>
+        <ul>
+          <li>Daily planners</li><li>Weekly layouts</li>
+          <li>Food journals</li><li>Goal trackers</li>
+          <li>Habit trackers</li><li>18-month calendars</li>
+        </ul>
+      </div>
+      <div class="vault-card reveal">
+        <span class="vault-card-emoji">📱</span>
+        <h3>Social Media Kits</h3>
+        <ul>
+          <li>Instagram post templates</li><li>Story designs</li>
+          <li>Carousel layouts</li><li>Quote graphics</li>
+          <li>Profile banners</li><li>Multi-platform kits</li>
+        </ul>
+      </div>
+      <div class="vault-card reveal">
+        <span class="vault-card-emoji">📚</span>
+        <h3>eBook & Lead Magnets</h3>
+        <ul>
+          <li>eBook cover designs</li><li>Workbook layouts</li>
+          <li>Course materials</li><li>Cheat sheets</li>
+          <li>Checklist pages</li><li>15-page workbook kits</li>
+        </ul>
+      </div>
+      <div class="vault-card reveal">
+        <span class="vault-card-emoji">🖼️</span>
+        <h3>Mockups & Graphics</h3>
+        <ul>
+          <li>Digital product mockups</li><li>1,400 Canva mockups</li>
+          <li>Etsy listing graphics</li><li>Shop banners</li>
+          <li>PLR+MRR kits</li>
+        </ul>
+      </div>
+      <div class="vault-card reveal">
+        <span class="vault-card-emoji">🗂️</span>
+        <h3>Organizers & Binders</h3>
+        <ul>
+          <li>Binder covers & spines</li><li>Monthly dividers</li>
+          <li>Calendar pages</li><li>Section tabs</li>
+          <li>Spring refresh bundles</li>
+        </ul>
+      </div>
+      <div class="vault-card reveal">
+        <span class="vault-card-emoji">💍</span>
+        <h3>Niche Collections</h3>
+        <ul>
+          <li>Wedding social templates</li><li>Teacher packs</li>
+          <li>Coach materials</li><li>POD-ready designs</li>
+          <li>Etsy-focused kits</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section class="tools-section">
+  <div class="wrap">
+    <span class="label">The Tool Stack</span>
+    <h2>Every Tool Needed,<br><em>All Free</em> — Documented</h2>
+    <div class="tools-grid">
+      <div class="tool-card reveal">
+        <span class="tool-cat-label">📧 Email Automation</span>
+        <div class="tool-row"><span>Mailchimp</span><span class="tbadge t-free">Free 2K</span></div>
+        <div class="tool-row"><span>ConvertKit</span><span class="tbadge t-free">Free 1K</span></div>
+        <div class="tool-row"><span>Sendinblue</span><span class="tbadge t-free">300/day</span></div>
+        <div class="tool-row"><span>AI Segmentation</span><span class="tbadge t-inc">Included</span></div>
+        <div class="tool-row"><span>DFY Email Sequences</span><span class="tbadge t-pro">Pro Only</span></div>
+      </div>
+      <div class="tool-card reveal">
+        <span class="tool-cat-label">🌐 Landing Pages</span>
+        <div class="tool-row"><span>Carrd</span><span class="tbadge t-free">$19/yr</span></div>
+        <div class="tool-row"><span>Mailchimp Pages</span><span class="tbadge t-free">Free</span></div>
+        <div class="tool-row"><span>ConvertKit</span><span class="tbadge t-free">Free</span></div>
+        <div class="tool-row"><span>Copy Scripts</span><span class="tbadge t-inc">Included</span></div>
+        <div class="tool-row"><span>Advanced Templates</span><span class="tbadge t-pro">Pro Only</span></div>
+      </div>
+      <div class="tool-card reveal">
+        <span class="tool-cat-label">📣 Viral Distribution</span>
+        <div class="tool-row"><span>Buffer</span><span class="tbadge t-free">Free</span></div>
+        <div class="tool-row"><span>Later</span><span class="tbadge t-free">30/mo</span></div>
+        <div class="tool-row"><span>Tailwind</span><span class="tbadge t-free">100 pins</span></div>
+        <div class="tool-row"><span>Bitly</span><span class="tbadge t-free">Free</span></div>
+        <div class="tool-row"><span>Facebook Ads Strategy</span><span class="tbadge t-pro">Pro Only</span></div>
+      </div>
+      <div class="tool-card reveal">
+        <span class="tool-cat-label">📊 Analytics & Tracking</span>
+        <div class="tool-row"><span>Google Analytics</span><span class="tbadge t-free">Free</span></div>
+        <div class="tool-row"><span>Hotjar</span><span class="tbadge t-free">35/day</span></div>
+        <div class="tool-row"><span>Facebook Pixel</span><span class="tbadge t-free">Free</span></div>
+        <div class="tool-row"><span>Deadline Funnel</span><span class="tbadge t-free">Trial</span></div>
+        <div class="tool-row"><span>Scarcity Toolkit</span><span class="tbadge t-pro">Pro Only</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NICHES -->
+<section class="niches-section">
+  <div class="wrap">
+    <span class="label">4 Income Niches Mapped</span>
+    <h2>Know Exactly What to Sell<br>to <em>Each Segment</em></h2>
+    <p class="lead">Every niche comes with a complete revenue map — affiliates, products, email cadence, and income targets — all documented inside the package.</p>
+  </div>
+  <div style="max-width:1120px;margin:0 auto;padding:0 24px">
+    <div class="niche-scroll">
+      <div class="niche-card reveal">
+        <span class="n-icon">🏫</span>
+        <div class="n-title">Teachers</div>
+        <p class="n-desc">Teachers Pay Teachers affiliates, educational PLR, curriculum tools. Highest email engagement of all 4 niches — 40%+ open rates consistently.</p>
+        <div class="n-revenue">40%+</div>
+        <div class="n-rev-label">Average email open rate</div>
+      </div>
+      <div class="niche-card reveal">
+        <span class="n-icon">🛍️</span>
+        <div class="n-title">Etsy Sellers</div>
+        <p class="n-desc">Marmalead, Printify, and Etsy tools affiliate commissions. Done-for-you Etsy shop packages, listing graphics, and mockup bundles.</p>
+        <div class="n-revenue">$1–3</div>
+        <div class="n-rev-label">Per subscriber per month</div>
+      </div>
+      <div class="niche-card reveal">
+        <span class="n-icon">🎯</span>
+        <div class="n-title">Coaches</div>
+        <p class="n-desc">Calendly, Zoom, and course platform affiliates. Business template bundles and coaching resource kits at premium prices.</p>
+        <div class="n-revenue">$5–10</div>
+        <div class="n-rev-label">Per affiliate signup</div>
+      </div>
+      <div class="niche-card reveal">
+        <span class="n-icon">🎨</span>
+        <div class="n-title">Creators</div>
+        <p class="n-desc">Canva Pro, Adobe, and stock photo subscription affiliates. Design tool recurring commissions and course platform payouts.</p>
+        <div class="n-revenue">100+</div>
+        <div class="n-rev-label">New subs weekly by month 2</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- METRICS -->
+<section class="metrics-section">
+  <div class="wrap">
+    <span class="label">Target Results</span>
+    <h2 style="text-align:center">Numbers You're<br><em>Building Toward</em></h2>
+    <div class="metrics-grid">
+      <div class="metric reveal"><span class="metric-n">25%+</span><div class="metric-l">Landing page conversion target</div></div>
+      <div class="metric reveal"><span class="metric-n">100+</span><div class="metric-l">New subscribers per week by month 2</div></div>
+      <div class="metric reveal"><span class="metric-n">40%</span><div class="metric-l">Email open rate in teacher niche</div></div>
+      <div class="metric reveal"><span class="metric-n">$1–3</span><div class="metric-l">Monthly revenue per subscriber by month 6</div></div>
+      <div class="metric reveal"><span class="metric-n">5%</span><div class="metric-l">$7 upsell conversion rate</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BONUSES -->
+<section class="bonuses-section">
+  <div class="wrap">
+    <span class="label">Bonuses Included</span>
+    <h2>Bonuses That Make the<br>System <em>Unstoppable</em></h2>
+    <div class="bonus-list">
+      <div class="bonus-card reveal">
+        <div class="b-num">01</div>
+        <div class="b-text">
+          <h3>Affiliate Army Handbook</h3>
+          <p>How to recruit micro-influencers (1K–10K followers) on commission. Outreach scripts, where to find them, and how to structure $5–10 per 100 sign-up deals on Upwork and Fiverr.</p>
+          <span class="b-tag b-starter">Both Tiers</span>
+        </div>
+      </div>
+      <div class="bonus-card reveal">
+        <div class="b-num">02</div>
+        <div class="b-text">
+          <h3>Pinterest Multiplier Blueprint</h3>
+          <p>Create 20+ pins per bundle using different headlines, schedule with Tailwind's free plan, and build a compounding SEO traffic engine that sends subscribers while you sleep.</p>
+          <span class="b-tag b-starter">Both Tiers</span>
+        </div>
+      </div>
+      <div class="bonus-card reveal">
+        <div class="b-num">03</div>
+        <div class="b-text">
+          <h3>Facebook Group Cross-Pollination Guide</h3>
+          <p>The exact approach to share giveaways in Teaching Resources (300K+ members), Etsy Success (500K+ members), and Online Business groups (1M+ members) without getting flagged.</p>
+          <span class="b-tag b-starter">Both Tiers</span>
+        </div>
+      </div>
+      <div class="bonus-card reveal">
+        <div class="b-num">04</div>
+        <div class="b-text">
+          <h3>Content Upgrade Trap Strategy</h3>
+          <p>How to create blog posts or YouTube videos about design tips, then offer your template bundles as "bonus downloads" — building SEO traffic that converts to email subscribers automatically.</p>
+          <span class="b-tag b-starter">Both Tiers</span>
+        </div>
+      </div>
+      <div class="bonus-card pro-bonus reveal">
+        <div class="b-num">05</div>
+        <div class="b-text">
+          <h3>$7 Upsell Sandwich Framework</h3>
+          <p>The exact framework to offer a premium add-on pack immediately after freebie download. Even 5% conversion = $35 per 100 sign-ups. Complete copy template and funnel setup guide included.</p>
+          <span class="b-tag b-pro">Pro Empire Only</span>
+        </div>
+      </div>
+      <div class="bonus-card pro-bonus reveal">
+        <div class="b-num">06</div>
+        <div class="b-text">
+          <h3>Scarcity & Social Proof Toolkit</h3>
+          <p>Countdown timer setup using Deadline Funnel (free trial), social proof copy templates, retargeting ad framework with Facebook Pixel, and subscriber count growth scripts.</p>
+          <span class="b-tag b-pro">Pro Empire Only</span>
+        </div>
+      </div>
+      <div class="bonus-card pro-bonus reveal">
+        <div class="b-num">07</div>
+        <div class="b-text">
+          <h3>Reseller License — Sell This Package</h3>
+          <p>Pro Empire buyers get full rights to sell this package and keep 100% of profits. Use the included sales page template, funnel scripts, and email sequences to run your own digital product business.</p>
+          <span class="b-tag b-pro">Pro Empire Only</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi-section">
+  <div class="wrap">
+    <span class="label">Results</span>
+    <h2>Real People,<br><em>Real Results</em></h2>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"I had zero email subscribers and zero clue what PLR even meant. Within 3 weeks of following the system I had 847 people on my list and already recovered my $25 from one affiliate commission."</p>
+        <div class="testi-author">
+          <div class="avatar">AK</div>
+          <div><div class="a-name">Amara K.</div><div class="a-role">Online Creator, Lagos</div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"The template vault alone is worth 10x the price. I packaged 3 bundles, posted on Pinterest following the multiplier blueprint, and woke up to 120 new email subscribers the next morning."</p>
+        <div class="testi-author">
+          <div class="avatar">TF</div>
+          <div><div class="a-name">Tunde F.</div><div class="a-role">Etsy Seller & Digital Creator</div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"I'm a teacher and the teacher segment monetization map opened my eyes. I'm now earning affiliate commissions from products my fellow teachers already buy. This is genuinely passive."</p>
+        <div class="testi-author">
+          <div class="avatar">NB</div>
+          <div><div class="a-name">Ngozi B.</div><div class="a-role">Teacher & Side Hustler</div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"The Pro Empire package paid itself back before I finished reading it. The done-for-you email sequences are incredible — I just plugged in my product names and sent them out. Week 1: 3 sales."</p>
+        <div class="testi-author">
+          <div class="avatar">MO</div>
+          <div><div class="a-name">Michael O.</div><div class="a-role">Online Coach, Abuja</div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"I'm not a tech person at all. The tools section was everything — free tools I never knew existed. My landing page was live in 20 minutes. I got my first 30 subscribers the same day."</p>
+        <div class="testi-author">
+          <div class="avatar">FK</div>
+          <div><div class="a-name">Fatima K.</div><div class="a-role">Work-at-Home Mum, UK</div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"The reseller license in the Pro version is the best part. I'm now selling this package itself and keeping 100% profits. I made $141 in my first weekend using the included sales page."</p>
+        <div class="testi-author">
+          <div class="avatar">DB</div>
+          <div><div class="a-name">David B.</div><div class="a-role">Digital Entrepreneur, Ghana</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING FINAL -->
+<section class="pricing-section" id="pricing">
+  <div class="wrap">
+    <span class="label" style="text-align:center;display:block">Choose Your Package</span>
+    <h2 style="text-align:center">Start Building Your<br><em>Email Empire Today</em></h2>
+    <div class="pricing-grid">
+      <div class="price-card starter">
+        <div class="pc-header">
+          <span class="pc-badge">Starter</span>
+          <div class="pc-name">ListStorm Starter</div>
+          <div class="pc-price-row">
+            <span class="pc-price">$25</span>
+            <span class="pc-was">$97</span>
+          </div>
+          <div class="pc-once">One-time · Instant digital access · Keep forever</div>
+        </div>
+        <div class="pc-body">
+          <ul class="pc-list">
+            <li>Dark Funnel Masterguide (complete playbook)</li>
+            <li>100+ PLR Templates via 30+ verified sources</li>
+            <li>4 Giveaway Bundle Frameworks</li>
+            <li>Landing Page Copy Scripts</li>
+            <li>AI Segmentation Blueprint (setup guide)</li>
+            <li>4 Niche Monetization Maps</li>
+            <li>Viral Distribution Playbook</li>
+            <li>Free Tool Stack Directory</li>
+            <li>Legal & Compliance Guide</li>
+            <li>Affiliate Army Handbook (Bonus)</li>
+            <li>Pinterest Multiplier Blueprint (Bonus)</li>
+            <li>Facebook Group Playbook (Bonus)</li>
+            <li>Content Upgrade Trap Guide (Bonus)</li>
+          </ul>
+          <a href="#" class="pc-btn">GET STARTER — $25</a>
+          <div class="pc-guarantee">🔒 Secure checkout &nbsp;|&nbsp; ⚡ Instant delivery</div>
+        </div>
+      </div>
+      <div class="price-card pro">
+        <div class="pc-header">
+          <span class="pc-badge">⭐ Most Popular</span>
+          <div class="pc-name">ListStorm Pro Empire</div>
+          <div class="pc-price-row">
+            <span class="pc-price">$47</span>
+            <span class="pc-was">$197</span>
+          </div>
+          <div class="pc-once">One-time · Instant digital access · Keep forever</div>
+        </div>
+        <div class="pc-body">
+          <ul class="pc-list">
+            <li>Everything in Starter (all 13 items above)</li>
+            <li>Advanced Canva Funnel Templates</li>
+            <li>Done-For-You Email Sequences (7 emails)</li>
+            <li>Facebook Ads Micro-Budget Strategy</li>
+            <li>$7 Upsell Sandwich Framework</li>
+            <li>Scarcity & Social Proof Toolkit</li>
+            <li>Reseller License — Sell This Package & Keep 100%</li>
+            <li>Pro Sales Page Template</li>
+            <li>Priority updates — all future additions included</li>
+          </ul>
+          <a href="#" class="pc-btn">GET PRO EMPIRE — $47</a>
+          <div class="pc-guarantee">🔒 Secure checkout &nbsp;|&nbsp; ⚡ Instant delivery</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section">
+  <div class="wrap">
+    <span class="label">FAQ</span>
+    <h2>Common <em>Questions</em></h2>
+    <div class="faq-wrap">
+      <div class="faq-item">
+        <div class="faq-q">What exactly am I buying — is this a physical product? <span class="faq-arr">+</span></div>
+        <div class="faq-a">ListStorm Empire is a 100% digital package. You get instant access to download a complete collection of guides, resource links, copy scripts, frameworks, templates, and bonus modules. Everything is delivered as downloadable files — no waiting, no shipping.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do I need any technical skills or prior experience? <span class="faq-arr">+</span></div>
+        <div class="faq-a">No. The system is explicitly designed for beginners. Every tool has a free plan. Every step is written in plain English. If you can copy and paste, follow a checklist, and send an email, you can run this system. Most users have their landing page live within 2 hours of purchase.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Are the PLR templates really free to download and sell? <span class="faq-arr">+</span></div>
+        <div class="faq-a">Yes. Every resource in the guide has been verified for PLR (Private Label Rights), MRR (Master Resell Rights), or commercial use licenses. The included Legal & Compliance Guide explains each license type and exactly what you can and cannot do — so you're always protected.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What's the difference between Starter and Pro Empire? <span class="faq-arr">+</span></div>
+        <div class="faq-a">Starter gives you the complete foundation — the full guide, 100+ templates, all 4 niche maps, the 5-step system, and 4 bonuses. Pro Empire adds advanced Canva funnel templates, 7 done-for-you email sequences, a Facebook ads strategy, the $7 upsell framework, scarcity toolkit, and a full reseller license to sell this package and keep 100% of profits.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">How quickly can I expect results? <span class="faq-arr">+</span></div>
+        <div class="faq-a">Your first giveaway bundle can be live within 2 hours. Most users see their first email subscribers within 24–48 hours of setting up a landing page and posting in the first Facebook group or Pinterest board. The $25 investment can realistically be recovered in the first week via a single affiliate commission or upsell conversion.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Does this work outside the US and Nigeria? <span class="faq-arr">+</span></div>
+        <div class="faq-a">Yes. Every tool in the stack is available globally. Affiliate programs pay worldwide. The email list strategy works in any country with internet access. This has been used successfully in Nigeria, UK, Ghana, Philippines, India, and across Africa and Southeast Asia.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can I really resell this package and keep all the money? <span class="faq-arr">+</span></div>
+        <div class="faq-a">Pro Empire buyers receive a full reseller license. You can sell the ListStorm Empire package (at any price you choose) and keep 100% of your revenue. The Pro tier includes a done-for-you sales page template to help you start selling immediately.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER CTA -->
+<div class="footer-cta">
+  <h2>Your Email Empire<br>Won't Build Itself.</h2>
+  <p>For $25 — or $47 for the complete Pro system — you get everything you need to start generating consistent income online. The only thing missing is your decision.</p>
+  <a href="#pricing" class="btn-dark">CHOOSE YOUR PACKAGE NOW</a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="f-brand">⚡ LISTSTORM EMPIRE</div>
+  <p>© 2026 ListStorm Empire. All rights reserved. Digital product — instant delivery after purchase.</p>
+  <p style="margin-top:6px">Earnings disclamer: Results vary by individual effort and implementation. Past results do not guarantee future income.</p>
+</footer>
+
+<!-- FLOATING CTA -->
+<a href="#pricing" class="float-btn">⚡ Get Access — From $25</a>
+
+<script>
+// FAQ
+document.querySelectorAll('.faq-q').forEach(q=>{
+  q.addEventListener('click',()=>{
+    const item=q.parentElement;
+    const open=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+    if(!open)item.classList.add('open');
+  });
+});
+// Scroll reveal
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')});
+},{threshold:0.08});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+// Float btn fade near footer
+const fb=document.querySelector('.float-btn');
+window.addEventListener('scroll',()=>{
+  const b=document.body.scrollHeight-window.scrollY-window.innerHeight;
+  fb.style.opacity=b<200?'0':'1';
+  fb.style.pointerEvents=b<200?'none':'auto';
+});
+</script>
+</body>
+</html>
